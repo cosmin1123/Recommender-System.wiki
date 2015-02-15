@@ -1,2 +1,2 @@
 ## Recommender-System ##
-1.
+Welcome to the Recommender System wiki.
