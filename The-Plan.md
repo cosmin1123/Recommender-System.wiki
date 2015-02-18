@@ -21,7 +21,7 @@
 * A list of items to recommend. Each item is going to have:
  * A score based on its type (an item can be in more than one category)
  * A score based on its rating (number of accesses/ user rating)
- * Dated of insertion
+ * Date of insertion
 
 ## The GUI ##
 * Every user will be able to see a list of recommended items, based on categories.
