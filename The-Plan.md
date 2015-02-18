@@ -25,7 +25,10 @@
 
 ## The GUI ##
 * Every user will be able to see a list of recommended items, based on categories.
-* I will display the users top 3 preferred categories, and he will be able to go left or right through the global rating.
+* I will display 3 preferred categories, and he will be able to go left or right through the global rating. 
+ * The first one is going to be of the same category as the article currently being read.
+ * The second one is going to be system made recommendations based on a neural networks algorithm.
+ * The third one is going to be represented by partially random made suggestions based also on the neural networks algorithm (I am going to randomly change the weights with a +- delta)
 * Under it, I will have the friends pick, where I will show the friends recommended articles, based on rating, friend score and preferred category. If the friends do not have recommended articles, then it is going to have articles recommended for his friends. If he has no friends, then it is not going to exist.
 * Under it, I will have the latest added items sorted by global score and preferred categories.
 ![GUI IMAGE](https://docs.google.com/drawings/d/1YdS73FwkTs6QWMsbxPIhj3YGK2CLEPDsZN2SC5F-VfA/pub?w=960&h=720)
