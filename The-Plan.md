@@ -13,7 +13,7 @@
 * Each user is going to have assigned an unique id.
 
 * In the database I will have for each user:
- * A list of friends, each with a certain rating (I can get the best friends with the Facebook API). I assume that your best friends have the same preferences as you and I need this because I can show you a limited amount of recommendations.
+ * A list of friends, each with a certain rating (I can get the best friends with the Facebook API). I assume that your best friends have the same preferences as you. I need this because I want to show you the best recommendations first.
  * A list of recommendations based on your previous history. It will be updated every time you access a new item.
  * A list of items recommended by you, directly ( a button like "Recommend", sharing is caring).
  * A score based on your preferred categories, determined by the items you selected/recommended.
