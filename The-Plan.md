@@ -5,7 +5,7 @@
 ## TODO ##
 1. A RESTful api server in order to serve user recommendations and to update them.
 2. Apache HBase in order to store user data and recommendations
-3. Friends recommendation.
+3. Friends recommendations.
 4. GUI for testing
 5. Dynamically changing user recommendation based on choices.
 
