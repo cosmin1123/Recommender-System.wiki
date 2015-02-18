@@ -22,6 +22,7 @@
  * A score based on its type (an item can be in more than one category)
  * A score based on its rating (number of accesses/ user rating)
  * Date of insertion
+ * Publisher
 
 ## The GUI ##
 * Every user will be able to see a list of recommended items, based on categories.
