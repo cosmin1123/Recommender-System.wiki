@@ -1,7 +1,7 @@
-## GET ##
+## GET - Read ##
 
-## PUT ##
+## PUT - Update ##
 
-## POST ##
+## POST - Create ##
 
-## DELETE ##
+## DELETE - Delete ##
