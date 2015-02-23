@@ -33,3 +33,24 @@
 * Under it, I will have the friends pick, where I will show the friends recommended articles, based on rating, friend score and preferred category. If the friends do not have recommended articles, then it is going to have articles recommended for his friends. If he has no friends, then it is not going to exist.
 * Under it, I will have the latest added items sorted by global score and preferred categories.
 ![GUI IMAGE](https://docs.google.com/drawings/d/1YdS73FwkTs6QWMsbxPIhj3YGK2CLEPDsZN2SC5F-VfA/pub?w=960&h=720)
+
+## Schedule ##
+Total time: 16 weeks
+* week 1 - 2 
+ * Learning java Spring and basic implementation of the REST api.
+ * Basic architecture design
+* week 3 - 4
+ * Implementation of HBase and basic database design, as presented above.
+ * Implement endpoints for the REST api in order to easily work with the items in the database.
+ * Create database script to easily populate it.
+* week 5
+ * Implement the friend recommendation.
+ * Make a basic survey, in order to find user preferences with recommendations.
+* week 6 - 7 
+ * Implementation of the related articles algorithm 
+ * Add necessary data to the database.
+* week 8 - 11
+ * Implement the recommended articles algorithm.
+* week 11 - 16
+ * Work on improving the related articles algorithm and the recommended articles algorithm.
+ * Find a good way of getting the user out of his own sphere, adding new articles, on each refresh
