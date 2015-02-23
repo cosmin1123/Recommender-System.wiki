@@ -19,6 +19,7 @@
  * A score based on your preferred categories, determined by the items you selected/recommended.
 
 * A list of items to recommend. Each item is going to have:
+ * item id
  * A score based on its type (an item can be in more than one category)
  * A score based on its rating (number of accesses/ user rating)
  * Date of insertion
