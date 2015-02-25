@@ -21,3 +21,8 @@
  * author                - String
  * rating                - double
  * related articles      - array of item ids
+
+## Actions
+* Find items with similar keywords
+* Get newest items
+* 
