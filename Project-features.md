@@ -17,5 +17,5 @@ Using this algorithms I will implement:
 * Latest article recommendation using algorithm 2.
  * I will recommend to the user articles that have been published in the last week.
  * I want to do this in order to increase the visibility of newly published articles that may interest an user.
-* Recommend collections to which an item may belong to.
+* Recommend collections to which an item may belong to using algorithm 2.
  * Can be used by the publishers.
