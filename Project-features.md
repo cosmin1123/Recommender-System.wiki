@@ -1,7 +1,7 @@
 Three types of algorithms:
 1. Related articles – Articles related to the current article
-2. Recommended articles – articles recommended by the system, based on the users history.
-3. Friend recommended articles – articles recommended by your friends (can get with Facebook or something similar. Another possibility would be to find persons with similar interests and get articles from their recommended articles or from their search history) 
+1. 2. Recommended articles – articles recommended by the system, based on the users history.
+1. 3. Friend recommended articles – articles recommended by your friends (can get with Facebook or something similar. Another possibility would be to find persons with similar interests and get articles from their recommended articles or from their search history) 
 
 User action:
 * Recommend article
