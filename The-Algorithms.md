@@ -1,0 +1,16 @@
+## Collaborative filtering algorithm ##
+* An algorithm used to find users with similar interests.
+* By having the similar users we can then predict what rating may the current user give to an item.
+* In order to find users with similar interests, we can use the Pearson correlation
+  ![](https://lh5.googleusercontent.com/6WCFuwQssaK3zWfOgSQ0wkQdWgHNHbBjK1NY5SaGcTOFc11w9ORnnrc7-CEXj0h0HsbIM2n16tY=w2560-h1150)
+ * where rai is the rating given by user a to item i and ra is the mean rating given by user a
+* In order to find items that may interest the user, we can use the following formula
+![](https://lh5.googleusercontent.com/eotd378CVxCvavtuEai2eOuTnHLQSfVH-nN4sa07YvxuO5Hv5Hr6Awzi0cKx0yBUlRbBogUaX3o=w2560-h1150)
+Bibliography:
+
+
+[0] http://www.wseas.us/e-library/conferences/2006hangzhou/papers/531-656.pdf
+
+[1] http://www2.research.att.com/~volinsky/netflix/Bellkor2008.pdf
+
+[2] http://arxiv.org/pdf/1406.2235.pdf
