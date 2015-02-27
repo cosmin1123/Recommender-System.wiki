@@ -25,4 +25,6 @@
 ## Actions
 * Find items with similar keywords
 * Get newest items
-* 
+* Get users rated item and item rating
+* Get what users saw a certain item
+* Get items seen by an user
