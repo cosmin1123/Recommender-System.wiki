@@ -20,11 +20,13 @@
  * collection references - array of collection URLs
  * author                - String
  * rating                - double
- * related articles      - array of item ids
 
 ## Actions
 * Get item keywords
 * Get newest items
-* Get users rated item and item rating
-* Get what users saw a certain item
+* Get user read history
 * Get items seen by an user
+* Get item department
+* Get item category
+* Get item author
+* Get item rating given by a certain user (qualifier = id)
