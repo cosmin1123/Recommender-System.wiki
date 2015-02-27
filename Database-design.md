@@ -23,7 +23,7 @@
  * related articles      - array of item ids
 
 ## Actions
-* Find items with similar keywords
+* Get item keywords
 * Get newest items
 * Get users rated item and item rating
 * Get what users saw a certain item
