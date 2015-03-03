@@ -15,7 +15,31 @@
  * Returns the latest articles
 
 ## POST - Create ##
+* useradd
+ * userId
+ * values
+* itemadd
+ * itemId
+ * values
 
 ## PUT - Update ##
+* updatehistory
+ * userId
+ * itemid
+* updateUser
+ * userId
+ * values
+* updateItem
+ * itemId
+ * values
+* adddirectrecommendation
+ * userId
+ * itemId
 
 ## DELETE - Delete ##
+* userdelete
+ * userId
+ * values
+* itemdelete
+ * itemId
+ * values
