@@ -7,7 +7,7 @@
 2. Apache HBase in order to store user data and recommendations
 3. Friends recommendations.
 4. GUI for testing
-5. Dynamically changing user recommendation based on choices.
+5. Dynamically changing user recommendation based on user history.
 
 ## Database implementation ##
 * Each user is going to have assigned an unique id.
