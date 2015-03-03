@@ -1,6 +1,6 @@
 ## Goals ##
 1. Easy to use RESTful API server.
-2. Unrestricted implementation, it can be used for anything(books, movies, etc).
+2. Unrestricted implementation.
 
 ## TODO ##
 1. A RESTful api server in order to serve user recommendations and to update them.
@@ -20,7 +20,7 @@
 
 * A list of items to recommend. Each item is going to have:
  * item id
- * A score based on its type (an item can be in more than one category)
+ * Category
  * A score based on its rating (number of accesses/ user rating)
  * Date of insertion
  * Publisher
