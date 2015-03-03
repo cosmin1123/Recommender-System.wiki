@@ -1,3 +1,162 @@
+## Hbase format
+HBase is an open source, non-relational, distributed database modeled after Google's BigTable and written in Java. It is developed as part of Apache Software Foundation's Apache Hadoop project and runs on top of HDFS (Hadoop Distributed Filesystem), providing BigTable-like capabilities for Hadoop. That is, it provides a fault-tolerant way of storing large quantities of sparse data (small amounts of information caught within a large collection of empty or unimportant data, such as finding the 50 largest items in a group of 2 billion records, or finding the non-zero items representing less than 0.1% of a huge collection).
+
+Hbase is divided into tables. Each table has a name.
+Then, each table has multiple row keys.
+Each row key can have multiple families (columns).
+Each family can have multiple qualifiers.
+Each qualifier has a value.
+
+<table>
+Table name
+<tr>
+<td>Row key</td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+</tr>
+
+<tr>
+<td></td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+</tr>
+
+
+<tr>
+<td>Row key</td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+</tr>
+
+<tr>
+<td></td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+</tr>
+
+
+<tr>
+<td>Row key</td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+
+<td>Family</td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+
+<td>Qualifier</td>
+<td>Qualifier</td>
+</tr>
+
+<tr>
+<td></td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+
+<td>Value</td>
+<td>Value</td>
+</tr>
+
+</table>
+
 ## Entities
 * users
  * user id                                - String
@@ -79,4 +238,33 @@
  <td> Ratings </td>
 </tr>
 
+<tr>
+ <td> Item id</td>
+ <td> Name </td>
+ <td> Content url</td>
+ <td> Date created </td>
+ <td> Title </td>
+ <td> Short title </td>
+ <td> Keywords </td>
+ <td> Department </td>
+ <td> Category </td>
+ <td> Collection references </td>
+ <td> Author </td>
+ <td>User id <td>User id</td>  <td>User id</td></td>
+</tr>
+
+<tr>
+ <td> String</td>
+ <td> String </td>
+ <td> String </td>
+ <td> Date </td>
+ <td> String </td>
+ <td> String </td>
+ <td> Array of Strings </td>
+ <td> String </td>
+ <td> String </td>
+ <td> Array of collection URLs </td>
+ <td> String </td>
+ <td>Double <td>Double</td>  <td>Double</td></td>
+</tr>
 </table>
