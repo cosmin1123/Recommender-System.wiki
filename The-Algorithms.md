@@ -22,7 +22,7 @@
 * An algorithm used to find users with similar interests and recommend items.
 * In order to find users with similar interests, we can use the Pearson correlation
   ![](http://swarm.cs.pub.ro/~cdidii/upload/Screen%20Shot%202015-02-27%20at%2011.38.24%20AM.png)
- * where rai is the rating given by user a to item i and ra is the mean rating given by user a
+ * where rai is the rating given by user a to item i and ra is the mean rating given by user a to the corated items.
 * In order to find items that may interest the user, we can use the following formula
 ![](http://swarm.cs.pub.ro/~cdidii/upload/Screen%20Shot%202015-02-27%20at%2011.40.04%20AM.png)
 
