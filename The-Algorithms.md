@@ -43,3 +43,5 @@ Bibliography:
 [2] http://arxiv.org/pdf/1406.2235.pdf
 
 [3] http://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf
+
+[4] http://ieeexplore.ieee.org/xpls/icp.jsp?arnumber=6122101
