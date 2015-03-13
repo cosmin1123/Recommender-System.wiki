@@ -1,3 +1,15 @@
+Table on Contents:
+
+1. [Required Data](#required-data)
+2. [Related Articles](#related-articles)
+ * [Item to item collaborative filtering] (#item-to-item-collaborative-filtering)
+ * [Computing the similarity between two articles] (#computing-the-similarity-between-two-articles)
+ * [TFIDF] (#tfidf)
+3. [Recommended Articles](#recommended-articles)
+ * [User to user collaborative filtering] (#user-to-user-collaborative-filtering)
+4. [Machine learning recommendations](#machine-learning-recommended)
+ * [Neural network algorithm] (#neural-network-algorithm)
+
 ## Required data ##
 * A sparse matrix for user ratings and users
 <table style="width:100%">
