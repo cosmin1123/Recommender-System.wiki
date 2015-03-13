@@ -236,6 +236,9 @@ Table name
  <td> Collection references </td>
  <td> Author </td>
  <td> Ratings </td>
+ <td>  </td>
+ <td>  </td>
+ <td> TFIDF </td>
 </tr>
 
 <tr>
@@ -251,6 +254,9 @@ Table name
  <td> Collection references </td>
  <td> Author </td>
  <td>User id <td>User id</td>  <td>User id</td></td>
+ <td> Word </td>
+ <td> Word </td>
+ <td> Word </td>
 </tr>
 
 <tr>
@@ -265,6 +271,7 @@ Table name
  <td> String </td>
  <td> Array of collection URLs </td>
  <td> String </td>
+ <td>Double <td>Double</td>  <td>Double</td></td>
  <td>Double <td>Double</td>  <td>Double</td></td>
 </tr>
 </table>
