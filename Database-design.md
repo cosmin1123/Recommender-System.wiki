@@ -275,3 +275,25 @@ Table name
  <td>Double <td>Double</td>  <td>Double</td></td>
 </tr>
 </table>
+
+### Table Name - TFIDF ###
+* One row will be used to hold the total article number
+<table>
+
+<tr>
+<td>Row key - word</td>
+</tr>
+
+<tr>
+<td>Total file appearances</td>
+</tr>
+
+
+<tr>
+<td>Total file appearances</td>
+</tr>
+
+<tr>
+<td> Integer </td>
+</tr>
+</table>
