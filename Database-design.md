@@ -239,6 +239,9 @@ Table name
  <td>  </td>
  <td>  </td>
  <td> TFIDF </td>
+ <td>  </td>
+ <td>  </td>
+ <td> Content </td>
 </tr>
 
 <tr>
@@ -257,6 +260,7 @@ Table name
  <td> Word </td>
  <td> Word </td>
  <td> Word </td>
+ <td> Content </td>
 </tr>
 
 <tr>
@@ -273,6 +277,7 @@ Table name
  <td> String </td>
  <td>Double <td>Double</td>  <td>Double</td></td>
  <td>Double <td>Double</td>  <td>Double</td></td>
+ <td> String </td>
 </tr>
 </table>
 
