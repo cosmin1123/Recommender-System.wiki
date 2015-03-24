@@ -107,3 +107,5 @@ Bibliography:
 [5] http://en.wikipedia.org/wiki/Cosine_similarity
 
 [6] http://en.wikipedia.org/wiki/Tf%E2%80%93idf
+
+[7] http://www.catalysoft.com/articles/StrikeAMatch.html
