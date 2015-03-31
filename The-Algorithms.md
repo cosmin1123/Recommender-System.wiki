@@ -91,6 +91,8 @@ Table on Contents:
 ## Neural network algorithm ##
 * It can be used to fill the sparse rating matrix and give accurate recommendations.
 * You gotta understand this my friend!!!!! see [0] -> Neural networks
+* Inputs: article similarity, article ratings, user similarity.
+* Output: article rating
 
 Bibliography:
 
