@@ -9,6 +9,8 @@
  * compare to solr
  * publish test data.
  * Finish thesis.
+ * Make sure that each section has an "introduction" before.
+
 ## Recommended articles ##
 * Compute user classes ( cache to what difference each user to a certain user class).
  * Not a lot of users have the same ratings
