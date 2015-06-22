@@ -3,6 +3,7 @@
 * CODE
  * Change name of methods
  * install on own laptop
+ * Use auto indent tool for better code.
 * Misc
  * Update architecture
  * compare to solr
